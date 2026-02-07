@@ -24,6 +24,12 @@ Multiple independent storage nodes hold replicated data, allowing reads and writ
 
 ## Running
 
+Install the requirements:
+
+```bash
+pip install -r requirements.txt
+```
+
 Start nodes (in separate terminals):
 
 ```bash
